@@ -1,12 +1,34 @@
 import streamlit as st
 import json
 
-# Oldal beállításai
+# 1. Oldal beállításai
 st.set_page_config(
-    page_title="Interaktív Tudástár – App Indítópult",
-    page_icon="🚀",
+    page_title="Monet – Privát Tudástár & App Indítópult",
+    page_icon="🎨",
     layout="wide"
 )
+
+# 2. Jelszavas védelem (Secrets használatával)
+if "authenticated" not in st.session_state:
+    st.session_state.authenticated = False
+
+if not st.session_state.authenticated:
+    col_login1, col_login2, col_login3 = st.columns([1, 2, 1])
+    with col_login2:
+        st.title("🔒 Monet – Privát Belépés")
+        st.markdown("*30 Év Kérdései – Személyes Interaktív Tudástár*")
+        st.divider()
+        pwd = st.text_input("Add meg a jelszót a belépéshez:", type="password")
+        if st.button("Belépés", type="primary", use_container_width=True):
+            # Ellenőrzés a Streamlit Secrets-ből
+            if "APP_PASSWORD" in st.secrets and pwd == st.secrets["APP_PASSWORD"]:
+                st.session_state.authenticated = True
+                st.rerun()
+            else:
+                st.error("❌ Hibás jelszó! (Ellenőrizd a Streamlit Secrets beállítást is.)")
+    st.stop()
+
+# --- INNENTŐL CSAK BEJELENTKEZÉS UTÁN LÁTHATÓ ---
 
 # Adatok betöltése
 @st.cache_data
@@ -23,7 +45,7 @@ except FileNotFoundError:
 apps = data.get("apps", [])
 
 # Fejléc és Statisztika sáv
-st.title(f"🚀 {data.get('portfolioTitle', 'App Indítópult')}")
+st.title(f"🎨 {data.get('portfolioTitle', 'Monet – App Indítópult')}")
 st.markdown(f"*{data.get('subtitle', '')}*")
 
 col_stat1, col_stat2, col_stat3 = st.columns(3)
@@ -38,7 +60,7 @@ with col_stat3:
 
 st.divider()
 
-# Oldalsáv: Keresés és Szűrők
+# Oldalsáv: Keresés, Szűrők és Kijelentkezés
 st.sidebar.header("🔍 Keresés & Szűrés")
 search_query = st.sidebar.text_input("Keresés név, leírás vagy címke alapján:", placeholder="pl. hormonok, pénz, kvíz...")
 
@@ -49,6 +71,11 @@ all_tags = sorted(list(set(tag for a in apps for tag in a.get("tags", []))))
 selected_tag = st.sidebar.selectbox("Címke (Tag):", ["Összes címke"] + all_tags)
 
 cols_per_row = st.sidebar.slider("Kártyák száma soronként:", min_value=1, max_value=3, value=2)
+
+st.sidebar.divider()
+if st.sidebar.button("🚪 Kijelentkezés", use_container_width=True):
+    st.session_state.authenticated = False
+    st.rerun()
 
 # Szűrési logika
 filtered_apps = apps
@@ -89,7 +116,7 @@ else:
                         tags_str = " ".join([f"`#{t}`" for t in app_item.get("tags", [])])
                         st.markdown(tags_str)
                         
-                        st.write("") # Kis térköz
+                        st.write("")
                         st.link_button(
                             "🚀 Alkalmazás megnyitása",
                             url=app_item["url"],
