@@ -1,24 +1,404 @@
 {
   "portfolioTitle": "30 Év Kérdései – Interaktív Tudástár & App Portfólió",
-  "subtitle": "38 interaktív alkalmazás pszichológiai, teológiai, pénzügyi és önismereti mintázatok feltárására.",
+  "subtitle": "40 interaktív alkalmazás pszichológiai, teológiai, pénzügyi, művészeti és életmódbeli rendszerek feltárására.",
   "apps": [
     {
       "id": 1,
-      "title": "Legális Szürkezóna: Amorális, de Büntetlen Üzleti Elvek",
-      "category": "Pénzügy & Fogyasztóvédelem",
-      "icon": "⚖️",
-      "description": "Üzleti, spirituális és digitális modellek boncolgatása, amelyek súlyos kárt okoznak, mégis legálisak maradnak.",
-      "tags": ["MLM", "Pszichológia", "Fogyasztóvédelem", "Szómágia"],
+      "title": "Anatomy – Emberi Test & Anatómia",
+      "category": "Egészség & Biohacking",
+      "icon": "🫀",
+      "description": "Az emberi szervezet felépítésének és élettani összefüggéseinek interaktív felfedezése.",
+      "tags": ["Anatómia", "Egészség", "Biológia"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
     {
       "id": 2,
-      "title": "Kísértéstől a Bűnig – Neurobiológiai és Bibliai Iránytű",
-      "category": "Önismeret & Teológia",
+      "title": "Apologetika Chat",
+      "category": "Teológia & Hitvédelem",
+      "icon": "✝️",
+      "description": "Hitvédelmi kérdések, filozófiai érvek és bibliai válaszok interaktív elemzése.",
+      "tags": ["Apologetika", "Biblia", "Hitvédelem"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 3,
+      "title": "Art Business – Műtárgypiac & Művészet",
+      "category": "Művészet & Zene",
+      "icon": "🎨",
+      "description": "A műtárgypiac működése, aukciós mechanizmusok és művészeti értékbecslés.",
+      "tags": ["Művészet", "Aukció", "Üzlet"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 4,
+      "title": "Bang! – Kártyajáték Segéd",
+      "category": "Játékok & Szimulációk",
+      "icon": "🤠",
+      "description": "Interaktív segédlet és szerep-menedzsment a népszerű vadnyugati társasjátékhoz.",
+      "tags": ["Játék", "Társasjáték", "Szórakozás"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 5,
+      "title": "Bible Project – Bibliai Tudástár",
+      "category": "Teológia & Hitvédelem",
+      "icon": "📖",
+      "description": "Bibliai könyvek, teológiai ívek és összefüggések rendszerezett áttekintése.",
+      "tags": ["Biblia", "Teológia", "Tanulmány"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 6,
+      "title": "Biohacking – Élettani Optimalizálás",
+      "category": "Egészség & Biohacking",
+      "icon": "🧬",
+      "description": "Alvás, hormonrendszer, energiaszint és kognitív teljesítmény tudatos optimalizálása.",
+      "tags": ["Biohacking", "Hormonok", "Életmód"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 7,
+      "title": "Cars – Autóipari & Használtautó Elemző",
+      "category": "Életmód & Gyakorlat",
+      "icon": "🚗",
+      "description": "Autóvásárlási buktatók, fenntartási költségek és műszaki szempontok elemzése.",
+      "tags": ["Autó", "Vásárlás", "Elemzés"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 8,
+      "title": "Classical Piano Repertoire",
+      "category": "Művészet & Zene",
+      "icon": "🎹",
+      "description": "Klasszikus zongoradarabok rendszerezett repertoárja, nehézségi szintek és zeneszerzők.",
+      "tags": ["Zongora", "Klasszikus zene", "Repertoár"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 9,
+      "title": "Code Gaming – Kódolás Játékosan",
+      "category": "Játékok & Szimulációk",
+      "icon": "💻",
+      "description": "Programozási logika és algoritmikus gondolkodás fejlesztése játékos feladatokon keresztül.",
+      "tags": ["Kódolás", "Játék", "Logika"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 10,
+      "title": "Communication – Kommunikációs Térkép",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🗣️",
+      "description": "Asszertív kommunikáció, konfliktuskezelés és rejtett üzenetek dekódolása.",
+      "tags": ["Kommunikáció", "Kapcsolatok", "Pszichológia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 11,
+      "title": "Corruption – Korrupció & Hatalmi Dinamikák",
+      "category": "Társadalom & Szürkezóna",
+      "icon": "🏛️",
+      "description": "Rendszerszintű visszaélések, hatalmi hálók és morális torzulások anatómiája.",
+      "tags": ["Korrupció", "Társadalom", "Etika"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 12,
+      "title": "Daily Auditor – Napi Önvizsgálat",
+      "category": "Pszichológia & Önismeret",
+      "icon": "📋",
+      "description": "Napi szokások, fókusz, időfelhasználás és lelki állapot tudatos auditálása.",
+      "tags": ["Önismeret", "Szokások", "Audit"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 13,
+      "title": "Dicsőítő Repertoár",
+      "category": "Művészet & Zene",
+      "icon": "🎸",
+      "description": "Gyülekezeti és dicsőítő énekek rendszerezett gyűjteménye és keresője.",
+      "tags": ["Zene", "Dicsőítés", "Repertoár"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 14,
+      "title": "Financial Advice – Pénzügyi Iránytű",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "💼",
+      "description": "Befektetési elvek, kockázatkezelés és pénzügyi döntéshozatal támogatása.",
+      "tags": ["Pénzügy", "Befektetés", "Tanácsadás"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 15,
+      "title": "Fraud – Csalások & Átverések Anatómiája",
+      "category": "Társadalom & Szürkezóna",
+      "icon": "🕵️",
+      "description": "Pénzügyi és digitális csalások pszichológiai mechanizmusai és védekezési stratégiák.",
+      "tags": ["Csalás", "Fogyasztóvédelem", "Pszichológia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 16,
+      "title": "HEXACO – Személyiségmodell Elemző",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🧠",
+      "description": "A hatfaktoros személyiségmodell (őszinteség-alázat, érzelmesség, extraverzió stb.) feltérképezése.",
+      "tags": ["HEXACO", "Személyiség", "Pszichológia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 17,
+      "title": "History Game – Történelmi Időutazás",
+      "category": "Játékok & Szimulációk",
+      "icon": "🏺",
+      "description": "Történelmi korszakok, események és döntési helyzetek játékos felfedezése.",
+      "tags": ["Történelem", "Játék", "Kvíz"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 18,
+      "title": "Household Wealth Deciles – Vagyoni Decilisek",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "📊",
+      "description": "Háztartások vagyoni eloszlása, jövedelmi szintek és társadalmi mobilitás elemzése.",
+      "tags": ["Vagyon", "Statisztika", "Közgazdaságtan"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 19,
+      "title": "Household GDP – Háztartási Gazdaság",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "🏠",
+      "description": "A háztartások gazdasági teljesítményének, fogyasztásának és megtakarításainak modellezése.",
+      "tags": ["GDP", "Háztartás", "Gazdaság"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 20,
+      "title": "IFRS – Nemzetközi Számviteli Iránytű",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "📑",
+      "description": "Nemzetközi pénzügyi beszámolási standardok (IFRS) logikája és gyakorlati alkalmazása.",
+      "tags": ["IFRS", "Számvitel", "Pénzügy"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 21,
+      "title": "Iránytű – Életvezetési & Döntési Rendszer",
+      "category": "Pszichológia & Önismeret",
       "icon": "🧭",
-      "description": "A 11 alapbűn és 5 társadalmi bűn hormonális mechanizmusai, vizuális folyamatábrája és bibliai megoldásai.",
-      "tags": ["Biblia", "Neurobiológia", "Hormonok", "SOS"],
+      "description": "Értékrend-alapú döntéshozatal és személyes iránykeresés strukturált támogatása.",
+      "tags": ["Iránytű", "Döntéshozatal", "Önismeret"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 22,
+      "title": "Japán – Nyelv & Kultúra Felfedező",
+      "category": "Nyelvek & Kultúra",
+      "icon": "🗾",
+      "description": "Japán nyelvi alapok, írásrendszerek és kulturális sajátosságok interaktív tanulása.",
+      "tags": ["Japán", "Nyelvtanulás", "Kultúra"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 23,
+      "title": "Karrier – Pályatervező & Stratéga",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "💼",
+      "description": "Szakmai fejlődés, munkaerőpiaci pozicionálás és karrierdöntések elemzése.",
+      "tags": ["Karrier", "Munka", "Stratégia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 24,
+      "title": "Legális Szürkezóna – Amorális Üzleti Elvek",
+      "category": "Társadalom & Szürkezóna",
+      "icon": "⚖️",
+      "description": "Súlyos kárt okozó, mégis büntetlen üzleti, spirituális és digitális modellek fogyasztóvédelmi elemzése.",
+      "tags": ["MLM", "Szómágia", "Fogyasztóvédelem", "Manipuláció"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 25,
+      "title": "Mantrailing – Kutyás Személykeresés",
+      "category": "Életmód & Gyakorlat",
+      "icon": "🐕",
+      "description": "A mantrailing edzések, nyomfektetés, szélirányok és kutyás munka naplózása és elemzése.",
+      "tags": ["Mantrailing", "Kutya", "Edzés"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 26,
+      "title": "Maszkabál – Szerepek & Képmutatás",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🎭",
+      "description": "Társadalmi álarcok, megfelelési kényszer és az autentikus én mögötti szerepjátékok feltárása.",
+      "tags": ["Szerepek", "Önismeret", "Pszichológia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 27,
+      "title": "Mi lett volna, ha... – Alternatív Forgatókönyvek",
+      "category": "Játékok & Szimulációk",
+      "icon": "⏳",
+      "description": "Történelmi és személyes döntési pontok alternatív kimeneteleinek modellezése.",
+      "tags": ["Szimuláció", "Történelem", "Döntések"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 28,
+      "title": "Mirror Pattern Analyzer – Tükör-mintázat Elemző",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🪞",
+      "description": "Kapcsolati projekciók, visszatérő életminták és önreflexiós tükrök elemzése.",
+      "tags": ["Mintázatok", "Önreflexió", "Kapcsolatok"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 29,
+      "title": "Music Learning – Zeneelmélet & Gyakorlás",
+      "category": "Művészet & Zene",
+      "icon": "🎼",
+      "description": "Zenei hallásfejlesztés, összhangzattan és hangszeres gyakorlás támogatása.",
+      "tags": ["Zene", "Tanulás", "Zeneelmélet"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 30,
+      "title": "Narcistic – Nárcisztikus Dinamikák Elemző",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🪞",
+      "description": "Nárcisztikus viselkedésminták, manipulációs körök és önvédelmi stratégiák feltérképezése.",
+      "tags": ["Nárcizmus", "Pszichológia", "Kapcsolatok"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 31,
+      "title": "Nyelvek – Nyelvtanulási Rendszer",
+      "category": "Nyelvek & Kultúra",
+      "icon": "🌍",
+      "description": "Idegen nyelvek hatékony elsajátítása, szókincsépítés és nyelvtani struktúrák.",
+      "tags": ["Nyelvek", "Tanulás", "Kommunikáció"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 32,
+      "title": "Okoskonyha – Tudatos Táplálkozás & Receptek",
+      "category": "Életmód & Gyakorlat",
+      "icon": "🍳",
+      "description": "Alapanyag-optimalizálás, egészséges receptek és konyhai tervezés.",
+      "tags": ["Konyha", "Táplálkozás", "Életmód"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 33,
+      "title": "Personal Finance – Személyes Pénzügyek",
+      "category": "Pénzügy & Gazdaság",
+      "icon": "💰",
+      "description": "Költségvetés-tervezés, megtakarítási stratégiák és vagyonépítési kalkulátorok.",
+      "tags": ["Pénzügy", "Megtakarítás", "Költségvetés"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 34,
+      "title": "Pletykagyár – Pletyka & Karaktergyilkosság Elemző",
+      "category": "Társadalom & Szürkezóna",
+      "icon": "📢",
+      "description": "A szóbeszéd, a rágalmazás és a csoportos kiközösítés pszichológiai mechanizmusai.",
+      "tags": ["Pletyka", "Társadalom", "Pszichológia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 35,
+      "title": "QuizUp – Tudáspróba & Kvíz Aréna",
+      "category": "Játékok & Szimulációk",
+      "icon": "❓",
+      "description": "Témakörökön átívelő interaktív kvízjáték a megszerzett tudás tesztelésére.",
+      "tags": ["Kvíz", "Játék", "Tudáspróba"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 36,
+      "title": "Schema Therapy – Sématerápiás Térkép",
+      "category": "Pszichológia & Önismeret",
+      "icon": "🧩",
+      "description": "Korai maladaptív sémák, sémamódok és érzelmi triggerek felismerése és kezelése.",
+      "tags": ["Sématerápia", "Pszichológia", "Önismeret"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 37,
+      "title": "Kísértéstől a Bűnig (Sin) – Bibliai & Hormonális Iránytű",
+      "category": "Teológia & Hitvédelem",
+      "icon": "🐍",
+      "description": "A 11 alapbűn és 5 társadalmi bűn hormonális csapdái, folyamatábrája, SOS megszakítója és bibliai megoldásai.",
+      "tags": ["Biblia", "Hormonok", "Bűnök", "SOS", "Folyamatábra"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 38,
+      "title": "Sport – Edzés & Teljesítmény Elemző",
+      "category": "Egészség & Biohacking",
+      "icon": "🏃",
+      "description": "Edzéstervezés, fizikai állóképesség és regeneráció nyomon követése.",
+      "tags": ["Sport", "Edzés", "Egészség"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 39,
+      "title": "Talmud Study – Talmudikus Tanulmányok",
+      "category": "Teológia & Hitvédelem",
+      "icon": "📜",
+      "description": "Zsidó bölcseleti szövegek, vitakultúra és értelmezési rétegek felfedezése.",
+      "tags": ["Talmud", "Teológia", "Történelem"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 40,
+      "title": "UNO – Kártyajáték Menedzser",
+      "category": "Játékok & Szimulációk",
+      "icon": "🃏",
+      "description": "Pontszámítás, szabályvariációk és statisztikák az UNO kártyajátékhoz.",
+      "tags": ["UNO", "Játék", "Társasjáték"],
       "url": "https://streamlit.app",
       "status": "Kész"
     }
