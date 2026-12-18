@@ -1,0 +1,26 @@
+{
+  "portfolioTitle": "30 Év Kérdései – Interaktív Tudástár & App Portfólió",
+  "subtitle": "38 interaktív alkalmazás pszichológiai, teológiai, pénzügyi és önismereti mintázatok feltárására.",
+  "apps": [
+    {
+      "id": 1,
+      "title": "Legális Szürkezóna: Amorális, de Büntetlen Üzleti Elvek",
+      "category": "Pénzügy & Fogyasztóvédelem",
+      "icon": "⚖️",
+      "description": "Üzleti, spirituális és digitális modellek boncolgatása, amelyek súlyos kárt okoznak, mégis legálisak maradnak.",
+      "tags": ["MLM", "Pszichológia", "Fogyasztóvédelem", "Szómágia"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    },
+    {
+      "id": 2,
+      "title": "Kísértéstől a Bűnig – Neurobiológiai és Bibliai Iránytű",
+      "category": "Önismeret & Teológia",
+      "icon": "🧭",
+      "description": "A 11 alapbűn és 5 társadalmi bűn hormonális mechanizmusai, vizuális folyamatábrája és bibliai megoldásai.",
+      "tags": ["Biblia", "Neurobiológia", "Hormonok", "SOS"],
+      "url": "https://streamlit.app",
+      "status": "Kész"
+    }
+  ]
+}
