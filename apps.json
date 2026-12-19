@@ -85,10 +85,10 @@
     {
       "id": 9,
       "title": "Code Gaming – Kódolás Játékosan",
-      "category": "Játékok & Szimulációk",
+      "category": "Oktatás & Tudástár",
       "icon": "💻",
       "description": "Programozási logika és algoritmikus gondolkodás fejlesztése játékos feladatokon keresztül.",
-      "tags": ["Kódolás", "Játék", "Logika"],
+      "tags": ["Kódolás", "Logika", "Tanulás"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
