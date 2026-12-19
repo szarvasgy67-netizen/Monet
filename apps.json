@@ -165,10 +165,10 @@
     {
       "id": 17,
       "title": "History Game – Történelmi Időutazás",
-      "category": "Játékok & Szimulációk",
+      "category": "Történelem & Kultúra",
       "icon": "🏺",
       "description": "Történelmi korszakok, események és döntési helyzetek játékos felfedezése.",
-      "tags": ["Történelem", "Játék", "Kvíz"],
+      "tags": ["Történelem", "Kvíz"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
@@ -245,27 +245,28 @@
     {
       "id": 25,
       "title": "Mantrailing – Kutyás Személykeresés",
-      "category": "Életmód & Gyakorlat",
+      "category": "Játékok & Szimulációk",
       "icon": "🐕",
       "description": "A mantrailing edzések, nyomfektetés, szélirányok és kutyás munka naplózása és elemzése.",
-      "tags": ["Mantrailing", "Kutya", "Edzés"],
+      "tags": ["Játék", "Mantrailing", "Kutya", "Edzés"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
+
     {
       "id": 26,
       "title": "Maszkabál – Szerepek & Képmutatás",
-      "category": "Pszichológia & Önismeret",
+      "category": "Játékok & Szimulációk",
       "icon": "🎭",
       "description": "Társadalmi álarcok, megfelelési kényszer és az autentikus én mögötti szerepjátékok feltárása.",
-      "tags": ["Szerepek", "Önismeret", "Pszichológia"],
+      "tags": ["Játék", "Szerepek", "Önismeret", "Pszichológia"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
     {
       "id": 27,
       "title": "Mi lett volna, ha... – Alternatív Forgatókönyvek",
-      "category": "Játékok & Szimulációk",
+      "category": "Történelem & Kultúra",
       "icon": "⏳",
       "description": "Történelmi és személyes döntési pontok alternatív kimeneteleinek modellezése.",
       "tags": ["Szimuláció", "Történelem", "Döntések"],
@@ -335,20 +336,20 @@
     {
       "id": 34,
       "title": "Pletykagyár – Pletyka & Karaktergyilkosság Elemző",
-      "category": "Társadalom & Szürkezóna",
+      "category": "Játékok & Szimulációk",
       "icon": "📢",
       "description": "A szóbeszéd, a rágalmazás és a csoportos kiközösítés pszichológiai mechanizmusai.",
-      "tags": ["Pletyka", "Társadalom", "Pszichológia"],
+      "tags": ["Játék", "Pletyka", "Társadalom", "Pszichológia"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
     {
       "id": 35,
       "title": "QuizUp – Tudáspróba & Kvíz Aréna",
-      "category": "Játékok & Szimulációk",
+      "category": "Oktatás & Tudástár",
       "icon": "❓",
-      "description": "Témakörökön átívelő interaktív kvízjáték a megszerzett tudás tesztelésére.",
-      "tags": ["Kvíz", "Játék", "Tudáspróba"],
+      "description": "Témakörökön átívelő interaktív kvíz a megszerzett tudás tesztelésére.",
+      "tags": ["Kvíz", "Tanulás", "Tudáspróba"],
       "url": "https://streamlit.app",
       "status": "Kész"
     },
